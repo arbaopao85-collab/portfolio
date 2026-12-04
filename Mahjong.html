@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Han-Syuan Pao's Night Market Mahjong Bingo project, including game screenshots, scoring, and a saved-results leaderboard.">
+  <title>Mahjong Bingo | Han-Syuan Pao</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="case-skip" href="#mahjong-content">
+    Skip to project content
+  </a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Han-Syuan Pao, home">
+        Han-Syuan Pao. <span>| Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a class="active" href="projects.html" aria-current="location">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a class="contact-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="case-main" id="mahjong-content">
+    <section
+      class="case-hero container case-width"
+      aria-labelledby="mahjong-title"
+    >
+      <a class="case-back-link" href="projects.html">
+        <span aria-hidden="true">←</span> All projects
+      </a>
+
+      <p class="about-kicker">ACADEMIC PROJECT / WEB DEVELOPMENT</p>
+
+      <h1 class="case-title" id="mahjong-title">
+        Night Market<br>
+        <em>Mahjong Bingo.</em>
+      </h1>
+
+      <p class="case-lead">
+        A browser game based on a Taiwanese night market game.
+        Players use mahjong tiles to complete bingo lines.
+      </p>
+
+      <dl class="case-facts">
+        <div>
+          <dt>My role</dt>
+          <dd>Game interface and web development</dd>
+        </div>
+
+        <div>
+          <dt>Audience</dt>
+          <dd>Casual players, including people new to mahjong</dd>
+        </div>
+
+        <div>
+          <dt>Tools</dt>
+          <dd>JavaScript, Node.js, Express.js, Handlebars</dd>
+        </div>
+
+      </dl>
+    </section>
+
+    <section
+      class="case-overview container case-width"
+      aria-labelledby="mahjong-overview-title"
+    >
+      <div>
+        <p class="about-kicker">PROJECT OVERVIEW</p>
+
+        <h2 class="case-section-title" id="mahjong-overview-title">
+          A night market game,<br>
+          in the browser<span class="blue-dot">.</span>
+        </h2>
+      </div>
+
+      <div class="case-body">
+        <p>
+          I built this game to share a Taiwanese night market activity through
+          a website. Players turn over hidden mahjong tiles and try to complete
+          a row, column, or diagonal on a 6 × 6 board. They do not need to know
+          traditional mahjong rules.
+        </p>
+
+        <p>
+          I built the board, tile interactions, win detection, and result display.
+          In the original application, I also connected the game to server routes
+          that save results and show a leaderboard.
+        </p>
+
+      </div>
+    </section>
+
+    <nav
+      class="case-toc container case-width"
+      aria-label="Mahjong project sections"
+    >
+      <a href="#mahjong-player">01. Player name</a>
+      <a href="#mahjong-gameplay">02. Game board</a>
+      <a href="#mahjong-results">03. Round results</a>
+      <a href="#mahjong-leaderboard">04. Leaderboard</a>
+      <a href="#mahjong-reflection">Reflection</a>
+    </nav>
+
+    <div class="container case-width">
+      <section
+        class="case-feature mahjong-feature-grid"
+        id="mahjong-player"
+        aria-labelledby="mahjong-player-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="mahjong-player-title">
+            01. Player name
+          </h2>
+
+          <div class="case-body">
+            <p>
+              Players enter a name before starting the original game.
+              This name appears with their saved result on the leaderboard.
+            </p>
+
+            <p>
+              I used one input field and clear buttons to keep this step short,
+              so players could start the game quickly.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure mahjong-shot--name">
+          <a
+            class="case-image-link"
+            href="assets/images/2/1.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the player-name dialog screenshot in a new tab"
+          >
+            <img
+              src="assets/images/2/1.png"
+              alt="Player-name dialog with an input field containing S1 and OK and Cancel buttons"
+              width="810"
+              height="296"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">View full-size image</span>
+          </a>
+
+          <figcaption>
+            Players enter a name to identify their saved results.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature case-feature--wide"
+        id="mahjong-gameplay"
+        aria-labelledby="mahjong-gameplay-title"
+      >
+        <div class="case-feature-copy">
+        
+          <h2 class="case-section-title" id="mahjong-gameplay-title">
+            02. Game board
+          </h2>
+
+          <div class="case-body">
+            <p>
+              The game has a 6 × 6 board and 15 hidden hand tiles.
+              When a player reveals a tile, matching tiles on the board
+              are marked, and the number of tiles left is updated.
+            </p>
+
+            <p>
+              Red circles show the matches, and a short message explains
+              the latest move. Players can use Start Game / Reshuffle
+              to start another round.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure">
+          <a
+            class="case-image-link"
+            href="assets/images/2/2.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the original game-board screenshot in a new tab"
+          >
+            <img
+              src="assets/images/2/2.png"
+              alt="Night Market Mahjong Bingo showing a six-by-six board, red circles around matched tiles, and a hand with eight tiles left"
+              width="2048"
+              height="1119"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">View full-size image</span>
+          </a>
+
+          <figcaption>
+            The board shows matched tiles, the remaining hand tiles,
+            and a message about the latest move.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature mahjong-feature-grid"
+        id="mahjong-results"
+        aria-labelledby="mahjong-results-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="mahjong-results-title">
+            03. Round results
+          </h2>
+
+          <div class="case-body">
+            <p>
+              When a round ends, a dialog shows the result and score.
+              Players can close it, play again, or open the leaderboard.
+            </p>
+
+            <p>
+              I kept the score and buttons in the same dialog so players
+              could see the result and decide what to do next.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure mahjong-shot--result">
+          <a
+            class="case-image-link"
+            href="assets/images/2/3.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the round-result screenshot in a new tab"
+          >
+            <img
+              src="assets/images/2/3.png"
+              alt="End-of-round dialog showing Challenge failed, a score of 100, and options to close, play again, or check the leaderboard"
+              width="732"
+              height="542"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">View full-size image</span>
+          </a>
+
+          <figcaption>
+            The result dialog shows the score and options for the next step.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature mahjong-feature-grid"
+        id="mahjong-leaderboard"
+        aria-labelledby="mahjong-leaderboard-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="mahjong-leaderboard-title">
+            04. Leaderboard
+          </h2>
+
+          <div class="case-body">
+            <p>
+              The original leaderboard shows player names, results, scores,
+              and the time each result was saved. Players can sort the results
+              to compare scores or select Back to Game to return to the board.
+            </p>
+
+            <p>
+              I used Node.js and Express.js routes to save game results
+              and send the saved data to the leaderboard.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure mahjong-shot--leaderboard">
+          <a
+            class="case-image-link"
+            href="assets/images/2/4.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the original leaderboard screenshot in a new tab"
+          >
+            <img
+              src="assets/images/2/4.png"
+              alt="Leaderboard with Back to Game and Sort by Score controls and columns for Player, Result, Score, and Time"
+              width="1318"
+              height="1372"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">View full-size image</span>
+          </a>
+
+          <figcaption>
+            The leaderboard lets players review their saved results.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-reflection"
+        id="mahjong-reflection"
+        aria-labelledby="mahjong-reflection-title"
+      >
+
+        <h2 class="case-section-title" id="mahjong-reflection-title">
+          Reflection
+        </h2>
+
+        <div class="case-body case-reflection-intro">
+          <p>
+            This project gave me practice with JavaScript interactions,
+            game messages, and server-side features. It also gave me a way
+            to share a Taiwanese game with people who may not have seen it before.
+          </p>
+        </div>
+
+        <div class="case-reflection-grid">
+          <article>
+            <h3>What I learned</h3>
+            <p>
+              I practiced tracking the current state of a game, checking for
+              completed lines, updating scores, and saving results. I also
+              learned to pay attention to instructions and messages that
+              help players understand each step.
+            </p>
+          </article>
+
+          <article>
+            <h3>Next steps</h3>
+            <p>
+              I would ask new players to try the game, check whether the
+              instructions are clear, and improve the layout on smaller
+              screens. I would also add more ways to show matches besides color.
+            </p>
+          </article>
+
+          <article class="case-reflection-wide">
+            <h3>Professional ethics</h3>
+            <p>
+              Player names appear in the leaderboard. If I share screenshots
+              with real player information, I would ask for permission
+              or hide their names.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <nav class="case-project-navigation" aria-label="Project navigation">
+        <a class="case-back-link" href="Fashion.html">
+          <span aria-hidden="true">←</span> Previous: Fashion E-commerce
+        </a>
+
+        <a class="button button-outline" href="iHerb.html">
+          Next: iHerb UX Redesign <span aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container site-footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html">
+          Han-Syuan Pao. <span>| Portfolio</span> 
+        </a>
+
+        <p>
+          Computer science graduate student interested in web development
+          and UX design.
+        </p>
+
+        <div class="footer-email-actions">
+          <button
+            class="footer-email email-copy-button"
+            type="button"
+            data-copy-email="paoha@oregonstate.edu"
+            aria-label="Copy email address: paoha@oregonstate.edu"
+          >
+            paoha@oregonstate.edu
+          </button>
+        </div>
+
+        <div class="footer-quick-links">
+          <a
+            href="https://github.com/arbaopao85-collab"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.8-.25.8-.56v-2.07c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.56-.3-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.18-3.1-.12-.3-.51-1.47.11-3.06 0 0 .96-.31 3.16 1.18a11.02 11.02 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.71 5.4-5.28 5.69.42.37.8 1.09.8 2.2v3.27c0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/han-syuan-pao-a05849441/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="5.3" r="1.8" fill="currentColor"></circle>
+              <path fill="currentColor" d="M3.5 9h3v11h-3zM9.5 9h2.9v1.5c.7-1.1 1.8-1.7 3.3-1.7 3.3 0 4.3 2.1 4.3 5.2V20h-3v-5.4c0-1.8-.3-2.8-1.9-2.8-1.7 0-2.6 1.1-2.6 2.8V20h-3z"></path>
+            </svg>
+          </a>
+
+          <button
+            class="footer-copy-email"
+            type="button"
+            data-copy-email="paoha@oregonstate.edu"
+            aria-label="Copy email address"
+            title="Copy email address"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+              <path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="footer-column" aria-label="Footer navigation">
+        <h2>Navigation</h2>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <nav class="footer-column" aria-label="Featured projects">
+        <h2>Projects</h2>
+        <a href="Fashion.html">Fashion E-commerce</a>
+        <a href="Mahjong.html">Mahjong Bingo</a>
+        <a href="iHerb.html">iHerb UX Redesign</a>
+      </nav>
+    </div>
+
+    <div class="container site-footer-bottom">
+      <p>© 2026 Han-Syuan Pao. Designed &amp; built by Han-Syuan Pao.</p>
+      <a class="footer-back-to-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+</body>
+</html>

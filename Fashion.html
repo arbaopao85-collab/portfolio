@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Han-Syuan Pao's fashion e-commerce project, featuring product discovery, outfit-planning interfaces, and seller navigation.">
+  <title>Fashion E-commerce | Han-Syuan Pao</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="case-skip" href="#fashion-content">
+    Skip to project content
+  </a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Han-Syuan Pao, home">
+        Han-Syuan Pao. <span>| Portfolio</span> 
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a class="active" href="projects.html" aria-current="location">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a class="contact-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="case-main" id="fashion-content">
+    <section
+      class="case-hero container case-width"
+      aria-labelledby="fashion-title"
+    >
+      <a class="case-back-link" href="projects.html">
+        <span aria-hidden="true">←</span> All projects
+      </a>
+
+      <p class="about-kicker">PERSONAL PROJECT / WEB DEVELOPMENT</p>
+
+      <h1 class="case-title" id="fashion-title">
+        Fashion<br>
+        <em>E-commerce.</em>
+      </h1>
+
+      <p class="case-lead">
+        A clothing-store website with product browsing, outfit planning,
+        and a menu for seller tools.
+      </p>
+
+      <dl class="case-facts">
+        <div>
+          <dt>My role</dt>
+          <dd>Interface design and front-end development</dd>
+        </div>
+
+        <div>
+          <dt>Audience</dt>
+          <dd>Online shoppers and clothing-store sellers</dd>
+        </div>
+
+        <div>
+          <dt>Tools</dt>
+          <dd>Next.js, TypeScript, Tailwind CSS</dd>
+        </div>
+
+      </dl>
+    </section>
+
+    <section
+      class="case-overview container case-width"
+      id="fashion-overview"
+      aria-labelledby="fashion-overview-title"
+    >
+      <div>
+        <p class="about-kicker">PROJECT OVERVIEW</p>
+
+        <h2 class="case-section-title" id="fashion-overview-title">
+          Shopping and<br>
+          store management<span class="blue-dot">.</span>
+        </h2>
+      </div>
+
+      <div class="case-body">
+        <p>
+          I started this personal project to practice building a clothing-store
+          website for both shoppers and sellers. Shoppers need to find products,
+          check their details, and look for matching items. Sellers need a way
+          to reach the tools they use to manage the store.
+        </p>
+
+        <p>
+          I worked on the interface design and front-end development. I built
+          page layouts, reusable components, shopping interactions, and floating
+          menus. I also designed the AI assistant and outfit builder interfaces
+          shown below.
+        </p>
+
+      </div>
+    </section>
+
+    <nav
+      class="case-toc container case-width"
+      aria-label="Fashion project features"
+    >
+      <a href="#fashion-filter">01. Filter</a>
+      <a href="#fashion-assistant">02. AI assistant</a>
+      <a href="#fashion-hotspots">03. Product links</a>
+      <a href="#fashion-outfit">04. Outfit builder</a>
+      <a href="#fashion-360">05. 360° view</a>
+      <a href="#fashion-seller-menu">06. Seller menu</a>
+      <a href="#fashion-reflection">Reflection</a>
+    </nav>
+
+    <div class="container case-width">
+      <section
+        class="case-feature case-feature--split"
+        id="fashion-filter"
+        aria-labelledby="fashion-filter-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="fashion-filter-title">
+            01. Filter
+          </h2>
+
+          <div class="case-body">
+            <p>
+              The category filter stays on screen as shoppers scroll.
+              They can choose Men, Women, Kids, or Accessories and then open
+              categories such as tops, pants, shoes, and outerwear.
+            </p>
+
+            <p>
+              I gave the filter a partly transparent background so it would
+              take up less visual space. I wanted shoppers to reach the
+              categories while still being able to focus on the products.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure case-figure--portrait">
+          <a
+            class="case-image-link"
+            href="assets/images/1/1.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the floating category filter screenshot in a new tab"
+          >
+            <img
+              src="assets/images/1/1.png"
+              alt="Translucent category buttons with a menu for tops, pants, shoes, and outerwear"
+              width="658"
+              height="938"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">
+              View full-size image <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <figcaption>
+            The floating filter stays available while shoppers browse products.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature case-feature--split"
+        id="fashion-assistant"
+        aria-labelledby="fashion-assistant-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="fashion-assistant-title">
+            02. AI assistant
+          </h2>
+
+          <p class="case-feature-status">INTERACTION PROTOTYPE</p>
+
+          <div class="case-body">
+            <p>
+              I designed this assistant interface for questions about products,
+              outfit choices, and store policies, such as returns and refunds.
+            </p>
+
+            <p>
+              The example question shows shoppers what they could ask.
+              The message field and send button show how a conversation
+              could start on the shopping page.
+            </p>
+
+            <p>
+              This prototype shows the layout and steps for using the assistant.
+              It still needs to be connected to an AI service.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure case-figure--portrait">
+          <a
+            class="case-image-link"
+            href="assets/images/1/2.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the AI assistant interface screenshot in a new tab"
+          >
+            <img
+              src="assets/images/1/2.png"
+              alt="AI assistant panel with an example shopping question, message field, and send button"
+              width="544"
+              height="864"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">
+              View full-size image <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <figcaption>
+            The assistant prototype shows where shoppers can ask questions.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature case-feature--wide"
+        id="fashion-hotspots"
+        aria-labelledby="fashion-hotspots-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="fashion-hotspots-title">
+            03. Product links
+          </h2>
+
+          <div class="case-body">
+            <p>
+              A product photo may show several items in one outfit.
+              I added clickable markers that link items such as pants,
+              shoes, and accessories to their product pages.
+            </p>
+
+            <p>
+              Shoppers can open an item directly from the outfit photo.
+              This gives them a way to find matching items without searching
+              for each one in the product list.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure">
+          <a
+            class="case-image-link"
+            href="assets/images/1/3.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the product hotspot screenshot in a new tab"
+          >
+            <img
+              src="assets/images/1/3.png"
+              alt="Product page with three plus-sign markers over the cover-image area"
+              width="2048"
+              height="983"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">
+              View full-size image <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <figcaption>
+            Clickable markers link the items in the photo to product pages.
+            This screenshot uses placeholder images.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature case-feature--wide"
+        id="fashion-outfit"
+        aria-labelledby="fashion-outfit-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="fashion-outfit-title">
+            04. Outfit builder
+          </h2>
+
+          <p class="case-feature-status">INTERACTION PROTOTYPE</p>
+
+          <div class="case-body">
+            <p>
+              I designed an outfit builder where shoppers can enter their
+              height, body type, preferred fit, and style. It also includes
+              a photo-upload area and options for choosing store items.
+            </p>
+
+            <p>
+              I divided the screen into three areas: body profile, item
+              selection, and outfit summary. This shows the steps for putting
+              together clothing, shoes, and accessories.
+            </p>
+
+            <p>
+              This is a prototype for an AI-assisted outfit builder.
+              The styling scores are examples used in the design.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure">
+          <a
+            class="case-image-link"
+            href="assets/images/1/4.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the outfit builder prototype screenshot in a new tab"
+          >
+            <img
+              src="assets/images/1/4.png"
+              alt="Outfit builder with body-profile fields, photo upload, matching-item cards, and an outfit summary"
+              width="2047"
+              height="1054"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">
+              View full-size image <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <figcaption>
+            The outfit builder groups profile details, item choices,
+            and the selected outfit on one screen.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature case-feature--wide"
+        id="fashion-360"
+        aria-labelledby="fashion-360-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="fashion-360-title">
+            05. 360° view
+          </h2>
+
+          <div class="case-body">
+            <p>
+              The product page has an option for a 360° view. The idea is to
+              let shoppers see a product from different angles before deciding
+              what to buy.
+            </p>
+
+            <p>
+              I placed this option with the fitting-room and outfit builder
+              links under Advanced Experience. This keeps the related viewing
+              and styling tools in one place.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure case-figure--compact">
+          <a
+            class="case-image-link"
+            href="assets/images/1/5.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the product-viewing options screenshot in a new tab"
+          >
+            <img
+              src="assets/images/1/5.png"
+              alt="Advanced Experience section with entries for 360-degree product viewing and the AI fitting room"
+              width="698"
+              height="284"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">
+              View full-size image <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <figcaption>
+            The product page groups viewing and styling tools
+            under Advanced Experience.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-feature case-feature--split"
+        id="fashion-seller-menu"
+        aria-labelledby="fashion-seller-menu-title"
+      >
+        <div class="case-feature-copy">
+
+          <h2 class="case-section-title" id="fashion-seller-menu-title">
+            06. Seller menu
+          </h2>
+
+          <div class="case-body">
+            <p>
+              I designed a circular menu on the left side of the seller
+              interface. It places shortcuts to store management pages
+              around a central menu button.
+            </p>
+
+            <p>
+              Sellers can select an icon to open a management page.
+              Each icon has a text label so they can see where it leads.
+            </p>
+
+            <p>
+              I wanted to keep the shortcuts in a small area and leave more
+              room for the settings page.
+            </p>
+          </div>
+        </div>
+
+        <figure class="case-figure case-figure--portrait case-figure--menu">
+          <a
+            class="case-image-link"
+            href="assets/images/1/6.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the circular seller menu screenshot in a new tab"
+          >
+            <img
+              src="assets/images/1/6.png"
+              alt="Circular seller navigation with management icons, arrow controls, and a Products text label"
+              width="426"
+              height="692"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <span class="case-image-hint">
+              View full-size image <span aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <figcaption>
+            The seller menu uses icons and text labels to identify each shortcut.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        class="case-reflection"
+        id="fashion-reflection"
+        aria-labelledby="fashion-reflection-title"
+      >
+
+        <h2 class="case-section-title" id="fashion-reflection-title">
+          Reflection
+        </h2>
+
+        <div class="case-body case-reflection-intro">
+          <p>
+            I built interfaces for product browsing, outfit planning, and
+            store management in one project. Working on both sides of the
+            store helped me think about the different tasks shoppers and
+            sellers need to complete.
+          </p>
+        </div>
+
+        <div class="case-reflection-grid">
+          <article>
+            <h3>What I learned</h3>
+            <p>
+              I practiced building reusable components, adjusting layouts
+              for different screen sizes, and creating interactive menus.
+              I also learned to consider what shoppers and sellers each
+              need from a page.
+            </p>
+          </article>
+
+          <article>
+            <h3>Next steps</h3>
+            <p>
+              I would connect the AI interfaces to a working service,
+              replace the sample product images and details, and test the
+              pages with shoppers and sellers on different devices.
+            </p>
+          </article>
+
+          <article class="case-reflection-wide">
+            <h3>Professional ethics</h3>
+            <p>
+              I label the AI features as prototypes and explain which content
+              is only an example. If I develop the photo-upload feature
+              further, I would explain how photos are used and give users
+              control over them. I would also check whether the floating
+              menus work with a keyboard and have readable labels and enough
+              text contrast.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <nav class="case-project-navigation" aria-label="Project navigation">
+        <a class="case-back-link" href="projects.html">
+          <span aria-hidden="true">←</span> All projects
+        </a>
+
+        <a class="button button-outline" href="Mahjong.html">
+          Next: Mahjong Bingo <span aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container site-footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html">
+          Han-Syuan Pao. <span>| Portfolio</span> 
+        </a>
+
+        <p>
+          Computer science graduate student interested in web development
+          and UX design.
+        </p>
+
+        <div class="footer-email-actions">
+          <button
+            class="footer-email email-copy-button"
+            type="button"
+            data-copy-email="paoha@oregonstate.edu"
+            aria-label="Copy email address: paoha@oregonstate.edu"
+          >
+            paoha@oregonstate.edu
+          </button>
+        </div>
+
+        <div class="footer-quick-links">
+          <a
+            href="https://github.com/arbaopao85-collab"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.8-.25.8-.56v-2.07c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.56-.3-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.18-3.1-.12-.3-.51-1.47.11-3.06 0 0 .96-.31 3.16 1.18a11.02 11.02 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.71 5.4-5.28 5.69.42.37.8 1.09.8 2.2v3.27c0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/han-syuan-pao-a05849441/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="5.3" r="1.8" fill="currentColor"></circle>
+              <path fill="currentColor" d="M3.5 9h3v11h-3zM9.5 9h2.9v1.5c.7-1.1 1.8-1.7 3.3-1.7 3.3 0 4.3 2.1 4.3 5.2V20h-3v-5.4c0-1.8-.3-2.8-1.9-2.8-1.7 0-2.6 1.1-2.6 2.8V20h-3z"></path>
+            </svg>
+          </a>
+
+          <button
+            class="footer-copy-email"
+            type="button"
+            data-copy-email="paoha@oregonstate.edu"
+            aria-label="Copy email address"
+            title="Copy email address"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+              <path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="footer-column" aria-label="Footer navigation">
+        <h2>Navigation</h2>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <nav class="footer-column" aria-label="Featured projects">
+        <h2>Projects</h2>
+        <a href="Fashion.html">Fashion E-commerce</a>
+        <a href="Mahjong.html">Mahjong Bingo</a>
+        <a href="iHerb.html">iHerb UX Redesign</a>
+      </nav>
+    </div>
+
+    <div class="container site-footer-bottom">
+      <p>© 2026 Han-Syuan Pao. Designed &amp; built by Han-Syuan Pao.</p>
+      <a class="footer-back-to-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
