@@ -405,3 +405,16 @@ select:focus-visible, textarea:focus-visible {
     padding: 20px;
   }
 }
+.work-card {
+  position: relative;
+}
+.work-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+.work-card:focus-within {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
